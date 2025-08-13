@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Traductor de Google</title>
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="scripts.js"></script>
+</head>
+
+<body>
+    <section>
+        <select id="sourceLanguage">
+            <option value="auto">Detectar idioma</option>
+            <option value="en">Inglés</option>
+            <option value="es">Español</option>
+            <option value="pt">Portugués</option>
+            <option value="zh">Chino</option>
+        </select>
+    </section>
+
+    <button id="swapLanguages">
+        Intercambiar idiomas
+    </button>
+
+    <section>
+        <select id="targetLanguage">
+            <option value="auto">Detectar idioma</option>
+            <option value="en">Inglés</option>
+            <option value="es">Español</option>
+            <option value="pt">Portugués</option>
+            <option value="zh">Chino</option>
+        </select>
+    </section>
+    <main>
+        <section>
+            <div>
+                <textarea id="inputText" placeholder="Introduce tu texto..." maxlength="5000"></textarea>
+            </div>
+        </section>
+
+        <section>
+            <div>
+                SALIDA
+                <output id="outputText"></output>
+
+                <footer>
+                    <button id="copyButton">
+                        Copiar
+                    </button>
+                </footer>
+            </div>
+        </section>
+    </main>
+</body>
+
+</html>
